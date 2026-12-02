@@ -1,0 +1,28 @@
+/* Page chrome for Sunpatch Hollow: the game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2e4a2f; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage {
+  width: min(1280px, 100vw);
+  padding: 8px;
+}
+#garden {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+.help {
+  margin: 8px 4px 0;
+  color: #dcead2;
+  font-size: 13px;
+  text-align: center;
+}
